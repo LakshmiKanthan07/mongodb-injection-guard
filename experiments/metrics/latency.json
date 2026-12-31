@@ -1,0 +1,98 @@
+{
+  "model": "hybrid-precise_rules_then_ml-e0acf157",
+  "requests_per_case": 1000,
+  "endpoints": {
+    "/login": {
+      "off": {
+        "median_ms": 13.032,
+        "p95_ms": 27.159
+      },
+      "on": {
+        "median_ms": 13.73,
+        "p95_ms": 28.093
+      },
+      "paired_overhead": {
+        "median_ms": 0.927,
+        "p95_ms": 24.465
+      },
+      "benign_statuses_with_middleware": {
+        "401": 1000
+      }
+    },
+    "/search": {
+      "off": {
+        "median_ms": 13.357,
+        "p95_ms": 27.329
+      },
+      "on": {
+        "median_ms": 13.55,
+        "p95_ms": 28.124
+      },
+      "paired_overhead": {
+        "median_ms": 0.973,
+        "p95_ms": 24.65
+      },
+      "benign_statuses_with_middleware": {
+        "200": 1000
+      }
+    },
+    "/profile/update": {
+      "off": {
+        "median_ms": 12.095,
+        "p95_ms": 27.442
+      },
+      "on": {
+        "median_ms": 14.259,
+        "p95_ms": 28.58
+      },
+      "paired_overhead": {
+        "median_ms": 0.926,
+        "p95_ms": 25.369
+      },
+      "benign_statuses_with_middleware": {
+        "200": 1000
+      }
+    },
+    "/products/filter": {
+      "off": {
+        "median_ms": 3.613,
+        "p95_ms": 26.52
+      },
+      "on": {
+        "median_ms": 4.987,
+        "p95_ms": 27.591
+      },
+      "paired_overhead": {
+        "median_ms": 1.015,
+        "p95_ms": 23.981
+      },
+      "benign_statuses_with_middleware": {
+        "200": 1000
+      }
+    }
+  },
+  "blocked_attack": {
+    "median_ms": 3.921,
+    "p95_ms": 27.054,
+    "statuses": {
+      "403": 1000
+    }
+  },
+  "detector_only": {
+    "median_ms": 0.148,
+    "p95_ms": 0.477
+  },
+  "held_out_test_rows": {
+    "original|benign|400_schema": 6,
+    "original|benign|403_detector": 13,
+    "original|benign|allowed": 13,
+    "original|malicious|400_schema": 3,
+    "original|malicious|403_detector": 41,
+    "synthetic_benign|benign|allowed": 225
+  },
+  "machine": {
+    "processor": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+    "python": "3.13.18",
+    "server": "werkzeug threaded, one client, sequential requests"
+  }
+}

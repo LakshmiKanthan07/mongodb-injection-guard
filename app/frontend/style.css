@@ -1,0 +1,50 @@
+:root {
+  color-scheme: light dark;
+  --page: #f4f5f7; --surface: #fff; --text: #191919; --muted: #5c5f66; --line: #dfe1e6;
+  --series-1: #257de0; --series-2: #f47230; --series-3: #00b894; --bad: #c0262c; --good: #006b12; --accent: #1b5fb0;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #101113; --surface: #191919; --text: #efefef; --muted: #a5a7ad; --line: #303236;
+    --series-1: #338ced; --series-2: #e76624; --series-3: #00a888; --bad: #ff8583; --good: #4fd463; --accent: #7db4f5;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--text); font: 15px/1.5 "Segoe UI Variable", "Segoe UI", system-ui, sans-serif; }
+header, nav, main { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-top: 22px; flex-wrap: wrap; }
+h1 { font-size: 1.45rem; margin: 0; letter-spacing: -.01em; }
+h2 { font-size: 1.02rem; margin: 0 0 10px; }
+.muted { color: var(--muted); margin: 2px 0 8px; }
+.skip { position: absolute; left: -999px; } .skip:focus { left: 8px; top: 8px; background: var(--surface); padding: 8px; }
+nav { display: flex; gap: 4px; flex-wrap: wrap; border-bottom: 1px solid var(--line); margin-top: 14px; }
+nav button { font-size: .93rem; padding-left: 8px !important; padding-right: 8px !important; background: none; color: var(--muted); border: 0; border-bottom: 3px solid transparent; border-radius: 0; padding: 10px 12px; white-space: nowrap; }
+nav button[aria-selected="true"] { color: var(--text); border-bottom-color: var(--accent); }
+main { padding-top: 18px; padding-bottom: 60px; }
+section[hidden] { display: none; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 18px; margin-bottom: 16px; min-width: 0; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; margin-bottom: 16px; }
+.tile { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+.tile b { display: block; font-size: 1.7rem; font-weight: 650; overflow-wrap: anywhere; }
+.tile:last-child b { font-size: 1.05rem; line-height: 2rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; }
+.grid .card { margin: 0; }
+.row { display: flex; gap: 14px; flex-wrap: wrap; align-items: end; } .between { justify-content: space-between; align-items: center; }
+label { display: block; margin: 6px 0; color: var(--muted); }
+select, textarea, button { font: inherit; color: var(--text); background: var(--page); border: 1px solid var(--line); border-radius: 7px; padding: 7px 10px; }
+textarea { width: 100%; font-family: Consolas, ui-monospace, monospace; resize: vertical; }
+button { cursor: pointer; background: var(--accent); border-color: var(--accent); color: var(--surface); font-weight: 600; margin-top: 8px; }
+button.ghost { background: transparent; color: var(--accent); margin: 0; }
+button:disabled { opacity: .6; cursor: progress; }
+:focus-visible { outline: 3px solid var(--series-2); outline-offset: 2px; }
+.pill { border: 1px solid var(--line); border-radius: 99px; padding: 4px 12px; background: var(--surface); }
+.verdict { font-weight: 700; } .verdict.bad { color: var(--bad); } .verdict.good { color: var(--good); }
+.chart { min-height: 320px; } .chart.tall { min-height: 400px; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 6px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--muted); font-weight: 600; white-space: nowrap; }
+code, pre { font-family: Consolas, ui-monospace, monospace; font-size: .88em; overflow-wrap: anywhere; white-space: pre-wrap; }
+.empty { color: var(--muted); padding: 24px 0; text-align: center; }
+ul.reasons { margin: 6px 0; padding-left: 18px; }
+@media (prefers-reduced-motion: no-preference) { section { animation: fade .18s ease-out; } @keyframes fade { from { opacity: 0; transform: translateY(4px); } } }

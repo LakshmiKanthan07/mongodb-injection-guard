@@ -1,0 +1,1918 @@
+{
+  "machine": {
+    "processor": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+    "logical_cores": 16,
+    "ram_gb": 23.4,
+    "python": "3.13.18",
+    "pyspark": "4.3.0",
+    "mode": "Spark local[*] on one Windows laptop, not a cluster; every Python task starts a new interpreter"
+  },
+  "repeats": 3,
+  "values": "total_seconds is [median, min, max]",
+  "sizes": {
+    "10000": {
+      "generation_seconds": 21.0,
+      "spark": {
+        "total_seconds": [
+          40.56,
+          40.52,
+          41.6
+        ],
+        "records_per_second": 247,
+        "stage_seconds": {
+          "ingest": 19.72,
+          "validate_clean": 0.53,
+          "features_detection_export": 19.28,
+          "aggregate": 1.05
+        },
+        "peak_memory_mb": 3162,
+        "rows_read": 10000,
+        "rows_invalid": 45,
+        "rows_duplicate": 54,
+        "rows_processed": 9901
+      },
+      "aggregates": {
+        "verdicts": [
+          {
+            "label": 0,
+            "blocked": false,
+            "count": 8393
+          },
+          {
+            "label": 1,
+            "blocked": false,
+            "count": 114
+          },
+          {
+            "label": 1,
+            "blocked": true,
+            "count": 1394
+          }
+        ],
+        "by_endpoint": [
+          {
+            "endpoint": "/login",
+            "blocked": false,
+            "count": 3392
+          },
+          {
+            "endpoint": "/login",
+            "blocked": true,
+            "count": 661
+          },
+          {
+            "endpoint": "/products/filter",
+            "blocked": false,
+            "count": 1291
+          },
+          {
+            "endpoint": "/products/filter",
+            "blocked": true,
+            "count": 95
+          },
+          {
+            "endpoint": "/profile/update",
+            "blocked": false,
+            "count": 843
+          },
+          {
+            "endpoint": "/profile/update",
+            "blocked": true,
+            "count": 222
+          },
+          {
+            "endpoint": "/search",
+            "blocked": false,
+            "count": 2981
+          },
+          {
+            "endpoint": "/search",
+            "blocked": true,
+            "count": 416
+          }
+        ],
+        "by_hour": [
+          {
+            "hour": 0,
+            "requests": 438,
+            "blocked": 53
+          },
+          {
+            "hour": 1,
+            "requests": 388,
+            "blocked": 51
+          },
+          {
+            "hour": 2,
+            "requests": 417,
+            "blocked": 54
+          },
+          {
+            "hour": 3,
+            "requests": 406,
+            "blocked": 54
+          },
+          {
+            "hour": 4,
+            "requests": 418,
+            "blocked": 66
+          },
+          {
+            "hour": 5,
+            "requests": 444,
+            "blocked": 64
+          },
+          {
+            "hour": 6,
+            "requests": 407,
+            "blocked": 53
+          },
+          {
+            "hour": 7,
+            "requests": 441,
+            "blocked": 58
+          },
+          {
+            "hour": 8,
+            "requests": 380,
+            "blocked": 66
+          },
+          {
+            "hour": 9,
+            "requests": 385,
+            "blocked": 58
+          },
+          {
+            "hour": 10,
+            "requests": 400,
+            "blocked": 59
+          },
+          {
+            "hour": 11,
+            "requests": 420,
+            "blocked": 47
+          },
+          {
+            "hour": 12,
+            "requests": 400,
+            "blocked": 70
+          },
+          {
+            "hour": 13,
+            "requests": 404,
+            "blocked": 55
+          },
+          {
+            "hour": 14,
+            "requests": 390,
+            "blocked": 45
+          },
+          {
+            "hour": 15,
+            "requests": 439,
+            "blocked": 58
+          },
+          {
+            "hour": 16,
+            "requests": 408,
+            "blocked": 52
+          },
+          {
+            "hour": 17,
+            "requests": 412,
+            "blocked": 61
+          },
+          {
+            "hour": 18,
+            "requests": 385,
+            "blocked": 55
+          },
+          {
+            "hour": 19,
+            "requests": 421,
+            "blocked": 68
+          },
+          {
+            "hour": 20,
+            "requests": 413,
+            "blocked": 63
+          },
+          {
+            "hour": 21,
+            "requests": 413,
+            "blocked": 61
+          },
+          {
+            "hour": 22,
+            "requests": 429,
+            "blocked": 53
+          },
+          {
+            "hour": 23,
+            "requests": 443,
+            "blocked": 70
+          }
+        ],
+        "by_operator": [
+          {
+            "operator": "and",
+            "blocked": true,
+            "count": 175
+          },
+          {
+            "operator": "elemMatch",
+            "blocked": true,
+            "count": 25
+          },
+          {
+            "operator": "eq",
+            "blocked": false,
+            "count": 289
+          },
+          {
+            "operator": "eq",
+            "blocked": true,
+            "count": 39
+          },
+          {
+            "operator": "exists",
+            "blocked": true,
+            "count": 143
+          },
+          {
+            "operator": "gt",
+            "blocked": false,
+            "count": 759
+          },
+          {
+            "operator": "gt",
+            "blocked": true,
+            "count": 93
+          },
+          {
+            "operator": "gte",
+            "blocked": false,
+            "count": 931
+          },
+          {
+            "operator": "gte",
+            "blocked": true,
+            "count": 14
+          },
+          {
+            "operator": "in",
+            "blocked": false,
+            "count": 265
+          },
+          {
+            "operator": "in",
+            "blocked": true,
+            "count": 73
+          },
+          {
+            "operator": "lt",
+            "blocked": false,
+            "count": 1143
+          },
+          {
+            "operator": "lt",
+            "blocked": true,
+            "count": 9
+          },
+          {
+            "operator": "lte",
+            "blocked": false,
+            "count": 511
+          },
+          {
+            "operator": "ne",
+            "blocked": true,
+            "count": 130
+          },
+          {
+            "operator": "nin",
+            "blocked": true,
+            "count": 60
+          },
+          {
+            "operator": "not",
+            "blocked": true,
+            "count": 108
+          },
+          {
+            "operator": "or",
+            "blocked": true,
+            "count": 225
+          },
+          {
+            "operator": "regex",
+            "blocked": false,
+            "count": 460
+          },
+          {
+            "operator": "regex",
+            "blocked": true,
+            "count": 176
+          },
+          {
+            "operator": "size",
+            "blocked": true,
+            "count": 41
+          },
+          {
+            "operator": "type",
+            "blocked": true,
+            "count": 102
+          },
+          {
+            "operator": "where",
+            "blocked": true,
+            "count": 99
+          }
+        ]
+      },
+      "pandas": {
+        "total_seconds": [
+          0.98,
+          0.85,
+          1.61
+        ],
+        "records_per_second": 10152,
+        "stage_seconds": {
+          "ingest": 0.04,
+          "validate_clean": 0.03,
+          "features_detection_export": 0.82,
+          "aggregate": 0.02
+        },
+        "peak_memory_mb": 2290,
+        "rows_read": 10000,
+        "rows_invalid": 45,
+        "rows_duplicate": 54,
+        "rows_processed": 9901
+      }
+    },
+    "50000": {
+      "generation_seconds": 19.38,
+      "spark": {
+        "total_seconds": [
+          41.41,
+          40.79,
+          43.47
+        ],
+        "records_per_second": 1207,
+        "stage_seconds": {
+          "ingest": 19.28,
+          "validate_clean": 0.61,
+          "features_detection_export": 20.35,
+          "aggregate": 1.01
+        },
+        "peak_memory_mb": 2762,
+        "rows_read": 50000,
+        "rows_invalid": 233,
+        "rows_duplicate": 244,
+        "rows_processed": 49523
+      },
+      "aggregates": {
+        "verdicts": [
+          {
+            "label": 0,
+            "blocked": false,
+            "count": 42081
+          },
+          {
+            "label": 1,
+            "blocked": false,
+            "count": 604
+          },
+          {
+            "label": 1,
+            "blocked": true,
+            "count": 6838
+          }
+        ],
+        "by_endpoint": [
+          {
+            "endpoint": "/login",
+            "blocked": false,
+            "count": 16808
+          },
+          {
+            "endpoint": "/login",
+            "blocked": true,
+            "count": 3201
+          },
+          {
+            "endpoint": "/products/filter",
+            "blocked": false,
+            "count": 6513
+          },
+          {
+            "endpoint": "/products/filter",
+            "blocked": true,
+            "count": 458
+          },
+          {
+            "endpoint": "/profile/update",
+            "blocked": false,
+            "count": 4223
+          },
+          {
+            "endpoint": "/profile/update",
+            "blocked": true,
+            "count": 1090
+          },
+          {
+            "endpoint": "/search",
+            "blocked": false,
+            "count": 15141
+          },
+          {
+            "endpoint": "/search",
+            "blocked": true,
+            "count": 2089
+          }
+        ],
+        "by_hour": [
+          {
+            "hour": 0,
+            "requests": 2060,
+            "blocked": 266
+          },
+          {
+            "hour": 1,
+            "requests": 2085,
+            "blocked": 268
+          },
+          {
+            "hour": 2,
+            "requests": 2013,
+            "blocked": 305
+          },
+          {
+            "hour": 3,
+            "requests": 2190,
+            "blocked": 301
+          },
+          {
+            "hour": 4,
+            "requests": 2059,
+            "blocked": 307
+          },
+          {
+            "hour": 5,
+            "requests": 2139,
+            "blocked": 286
+          },
+          {
+            "hour": 6,
+            "requests": 2036,
+            "blocked": 285
+          },
+          {
+            "hour": 7,
+            "requests": 2167,
+            "blocked": 286
+          },
+          {
+            "hour": 8,
+            "requests": 2048,
+            "blocked": 288
+          },
+          {
+            "hour": 9,
+            "requests": 2048,
+            "blocked": 289
+          },
+          {
+            "hour": 10,
+            "requests": 2073,
+            "blocked": 287
+          },
+          {
+            "hour": 11,
+            "requests": 2083,
+            "blocked": 275
+          },
+          {
+            "hour": 12,
+            "requests": 2002,
+            "blocked": 292
+          },
+          {
+            "hour": 13,
+            "requests": 1979,
+            "blocked": 276
+          },
+          {
+            "hour": 14,
+            "requests": 2028,
+            "blocked": 269
+          },
+          {
+            "hour": 15,
+            "requests": 2071,
+            "blocked": 276
+          },
+          {
+            "hour": 16,
+            "requests": 2004,
+            "blocked": 240
+          },
+          {
+            "hour": 17,
+            "requests": 2025,
+            "blocked": 285
+          },
+          {
+            "hour": 18,
+            "requests": 2018,
+            "blocked": 287
+          },
+          {
+            "hour": 19,
+            "requests": 2086,
+            "blocked": 297
+          },
+          {
+            "hour": 20,
+            "requests": 2072,
+            "blocked": 300
+          },
+          {
+            "hour": 21,
+            "requests": 2108,
+            "blocked": 290
+          },
+          {
+            "hour": 22,
+            "requests": 2052,
+            "blocked": 273
+          },
+          {
+            "hour": 23,
+            "requests": 2077,
+            "blocked": 310
+          }
+        ],
+        "by_operator": [
+          {
+            "operator": "and",
+            "blocked": true,
+            "count": 860
+          },
+          {
+            "operator": "elemMatch",
+            "blocked": true,
+            "count": 132
+          },
+          {
+            "operator": "eq",
+            "blocked": false,
+            "count": 1395
+          },
+          {
+            "operator": "eq",
+            "blocked": true,
+            "count": 207
+          },
+          {
+            "operator": "exists",
+            "blocked": true,
+            "count": 704
+          },
+          {
+            "operator": "gt",
+            "blocked": false,
+            "count": 3882
+          },
+          {
+            "operator": "gt",
+            "blocked": true,
+            "count": 427
+          },
+          {
+            "operator": "gte",
+            "blocked": false,
+            "count": 4779
+          },
+          {
+            "operator": "gte",
+            "blocked": true,
+            "count": 57
+          },
+          {
+            "operator": "in",
+            "blocked": false,
+            "count": 1466
+          },
+          {
+            "operator": "in",
+            "blocked": true,
+            "count": 287
+          },
+          {
+            "operator": "lt",
+            "blocked": false,
+            "count": 5776
+          },
+          {
+            "operator": "lt",
+            "blocked": true,
+            "count": 33
+          },
+          {
+            "operator": "lte",
+            "blocked": false,
+            "count": 2569
+          },
+          {
+            "operator": "ne",
+            "blocked": true,
+            "count": 613
+          },
+          {
+            "operator": "nin",
+            "blocked": true,
+            "count": 279
+          },
+          {
+            "operator": "nor",
+            "blocked": true,
+            "count": 27
+          },
+          {
+            "operator": "not",
+            "blocked": true,
+            "count": 540
+          },
+          {
+            "operator": "or",
+            "blocked": true,
+            "count": 1028
+          },
+          {
+            "operator": "regex",
+            "blocked": false,
+            "count": 2201
+          },
+          {
+            "operator": "regex",
+            "blocked": true,
+            "count": 822
+          },
+          {
+            "operator": "size",
+            "blocked": true,
+            "count": 233
+          },
+          {
+            "operator": "type",
+            "blocked": true,
+            "count": 534
+          },
+          {
+            "operator": "where",
+            "blocked": true,
+            "count": 468
+          }
+        ]
+      },
+      "pandas": {
+        "total_seconds": [
+          4.81,
+          4.56,
+          5.28
+        ],
+        "records_per_second": 10397,
+        "stage_seconds": {
+          "ingest": 0.05,
+          "validate_clean": 0.09,
+          "features_detection_export": 4.49,
+          "aggregate": 0.1
+        },
+        "peak_memory_mb": 2389,
+        "rows_read": 50000,
+        "rows_invalid": 233,
+        "rows_duplicate": 244,
+        "rows_processed": 49523
+      }
+    },
+    "100000": {
+      "generation_seconds": 19.45,
+      "spark": {
+        "total_seconds": [
+          42.58,
+          42.09,
+          43.98
+        ],
+        "records_per_second": 2348,
+        "stage_seconds": {
+          "ingest": 19.13,
+          "validate_clean": 0.72,
+          "features_detection_export": 21.96,
+          "aggregate": 0.98
+        },
+        "peak_memory_mb": 3162,
+        "rows_read": 100000,
+        "rows_invalid": 488,
+        "rows_duplicate": 502,
+        "rows_processed": 99010
+      },
+      "aggregates": {
+        "verdicts": [
+          {
+            "label": 0,
+            "blocked": false,
+            "count": 84122
+          },
+          {
+            "label": 1,
+            "blocked": false,
+            "count": 1223
+          },
+          {
+            "label": 1,
+            "blocked": true,
+            "count": 13665
+          }
+        ],
+        "by_endpoint": [
+          {
+            "endpoint": "/login",
+            "blocked": false,
+            "count": 33691
+          },
+          {
+            "endpoint": "/login",
+            "blocked": true,
+            "count": 6338
+          },
+          {
+            "endpoint": "/products/filter",
+            "blocked": false,
+            "count": 12834
+          },
+          {
+            "endpoint": "/products/filter",
+            "blocked": true,
+            "count": 952
+          },
+          {
+            "endpoint": "/profile/update",
+            "blocked": false,
+            "count": 8440
+          },
+          {
+            "endpoint": "/profile/update",
+            "blocked": true,
+            "count": 2185
+          },
+          {
+            "endpoint": "/search",
+            "blocked": false,
+            "count": 30380
+          },
+          {
+            "endpoint": "/search",
+            "blocked": true,
+            "count": 4190
+          }
+        ],
+        "by_hour": [
+          {
+            "hour": 0,
+            "requests": 4137,
+            "blocked": 529
+          },
+          {
+            "hour": 1,
+            "requests": 4123,
+            "blocked": 563
+          },
+          {
+            "hour": 2,
+            "requests": 4114,
+            "blocked": 594
+          },
+          {
+            "hour": 3,
+            "requests": 4174,
+            "blocked": 576
+          },
+          {
+            "hour": 4,
+            "requests": 4092,
+            "blocked": 585
+          },
+          {
+            "hour": 5,
+            "requests": 4183,
+            "blocked": 563
+          },
+          {
+            "hour": 6,
+            "requests": 4215,
+            "blocked": 575
+          },
+          {
+            "hour": 7,
+            "requests": 4173,
+            "blocked": 574
+          },
+          {
+            "hour": 8,
+            "requests": 4132,
+            "blocked": 580
+          },
+          {
+            "hour": 9,
+            "requests": 4098,
+            "blocked": 582
+          },
+          {
+            "hour": 10,
+            "requests": 4155,
+            "blocked": 541
+          },
+          {
+            "hour": 11,
+            "requests": 4183,
+            "blocked": 541
+          },
+          {
+            "hour": 12,
+            "requests": 4118,
+            "blocked": 609
+          },
+          {
+            "hour": 13,
+            "requests": 3965,
+            "blocked": 542
+          },
+          {
+            "hour": 14,
+            "requests": 4074,
+            "blocked": 561
+          },
+          {
+            "hour": 15,
+            "requests": 4130,
+            "blocked": 569
+          },
+          {
+            "hour": 16,
+            "requests": 4071,
+            "blocked": 535
+          },
+          {
+            "hour": 17,
+            "requests": 4080,
+            "blocked": 553
+          },
+          {
+            "hour": 18,
+            "requests": 4096,
+            "blocked": 555
+          },
+          {
+            "hour": 19,
+            "requests": 4074,
+            "blocked": 572
+          },
+          {
+            "hour": 20,
+            "requests": 4046,
+            "blocked": 586
+          },
+          {
+            "hour": 21,
+            "requests": 4210,
+            "blocked": 603
+          },
+          {
+            "hour": 22,
+            "requests": 4155,
+            "blocked": 557
+          },
+          {
+            "hour": 23,
+            "requests": 4212,
+            "blocked": 620
+          }
+        ],
+        "by_operator": [
+          {
+            "operator": "and",
+            "blocked": true,
+            "count": 1713
+          },
+          {
+            "operator": "elemMatch",
+            "blocked": true,
+            "count": 285
+          },
+          {
+            "operator": "eq",
+            "blocked": false,
+            "count": 2785
+          },
+          {
+            "operator": "eq",
+            "blocked": true,
+            "count": 417
+          },
+          {
+            "operator": "exists",
+            "blocked": true,
+            "count": 1399
+          },
+          {
+            "operator": "gt",
+            "blocked": false,
+            "count": 7722
+          },
+          {
+            "operator": "gt",
+            "blocked": true,
+            "count": 848
+          },
+          {
+            "operator": "gte",
+            "blocked": false,
+            "count": 9520
+          },
+          {
+            "operator": "gte",
+            "blocked": true,
+            "count": 148
+          },
+          {
+            "operator": "in",
+            "blocked": false,
+            "count": 3024
+          },
+          {
+            "operator": "in",
+            "blocked": true,
+            "count": 617
+          },
+          {
+            "operator": "lt",
+            "blocked": false,
+            "count": 11528
+          },
+          {
+            "operator": "lt",
+            "blocked": true,
+            "count": 75
+          },
+          {
+            "operator": "lte",
+            "blocked": false,
+            "count": 5018
+          },
+          {
+            "operator": "ne",
+            "blocked": true,
+            "count": 1302
+          },
+          {
+            "operator": "nin",
+            "blocked": true,
+            "count": 552
+          },
+          {
+            "operator": "nor",
+            "blocked": true,
+            "count": 54
+          },
+          {
+            "operator": "not",
+            "blocked": true,
+            "count": 1018
+          },
+          {
+            "operator": "or",
+            "blocked": true,
+            "count": 2080
+          },
+          {
+            "operator": "regex",
+            "blocked": false,
+            "count": 4440
+          },
+          {
+            "operator": "regex",
+            "blocked": true,
+            "count": 1641
+          },
+          {
+            "operator": "size",
+            "blocked": true,
+            "count": 452
+          },
+          {
+            "operator": "type",
+            "blocked": true,
+            "count": 1013
+          },
+          {
+            "operator": "where",
+            "blocked": true,
+            "count": 962
+          }
+        ]
+      },
+      "pandas": {
+        "total_seconds": [
+          11.01,
+          10.57,
+          11.28
+        ],
+        "records_per_second": 9081,
+        "stage_seconds": {
+          "ingest": 0.05,
+          "validate_clean": 0.19,
+          "features_detection_export": 10.65,
+          "aggregate": 0.13
+        },
+        "peak_memory_mb": 2930,
+        "rows_read": 100000,
+        "rows_invalid": 488,
+        "rows_duplicate": 502,
+        "rows_processed": 99010
+      }
+    },
+    "250000": {
+      "generation_seconds": 21.96,
+      "spark": {
+        "total_seconds": [
+          46.09,
+          45.32,
+          46.13
+        ],
+        "records_per_second": 5424,
+        "stage_seconds": {
+          "ingest": 19.62,
+          "validate_clean": 1.23,
+          "features_detection_export": 23.55,
+          "aggregate": 0.94
+        },
+        "peak_memory_mb": 4085,
+        "rows_read": 250000,
+        "rows_invalid": 1263,
+        "rows_duplicate": 1272,
+        "rows_processed": 247465
+      },
+      "aggregates": {
+        "verdicts": [
+          {
+            "label": 0,
+            "blocked": false,
+            "count": 210148
+          },
+          {
+            "label": 1,
+            "blocked": false,
+            "count": 3086
+          },
+          {
+            "label": 1,
+            "blocked": true,
+            "count": 34231
+          }
+        ],
+        "by_endpoint": [
+          {
+            "endpoint": "/login",
+            "blocked": false,
+            "count": 84416
+          },
+          {
+            "endpoint": "/login",
+            "blocked": true,
+            "count": 15952
+          },
+          {
+            "endpoint": "/products/filter",
+            "blocked": false,
+            "count": 32037
+          },
+          {
+            "endpoint": "/products/filter",
+            "blocked": true,
+            "count": 2293
+          },
+          {
+            "endpoint": "/profile/update",
+            "blocked": false,
+            "count": 20939
+          },
+          {
+            "endpoint": "/profile/update",
+            "blocked": true,
+            "count": 5370
+          },
+          {
+            "endpoint": "/search",
+            "blocked": false,
+            "count": 75842
+          },
+          {
+            "endpoint": "/search",
+            "blocked": true,
+            "count": 10616
+          }
+        ],
+        "by_hour": [
+          {
+            "hour": 0,
+            "requests": 10343,
+            "blocked": 1376
+          },
+          {
+            "hour": 1,
+            "requests": 10389,
+            "blocked": 1417
+          },
+          {
+            "hour": 2,
+            "requests": 10267,
+            "blocked": 1447
+          },
+          {
+            "hour": 3,
+            "requests": 10488,
+            "blocked": 1460
+          },
+          {
+            "hour": 4,
+            "requests": 10372,
+            "blocked": 1402
+          },
+          {
+            "hour": 5,
+            "requests": 10384,
+            "blocked": 1467
+          },
+          {
+            "hour": 6,
+            "requests": 10348,
+            "blocked": 1355
+          },
+          {
+            "hour": 7,
+            "requests": 10347,
+            "blocked": 1441
+          },
+          {
+            "hour": 8,
+            "requests": 10227,
+            "blocked": 1461
+          },
+          {
+            "hour": 9,
+            "requests": 10240,
+            "blocked": 1475
+          },
+          {
+            "hour": 10,
+            "requests": 10354,
+            "blocked": 1380
+          },
+          {
+            "hour": 11,
+            "requests": 10475,
+            "blocked": 1429
+          },
+          {
+            "hour": 12,
+            "requests": 10395,
+            "blocked": 1465
+          },
+          {
+            "hour": 13,
+            "requests": 10147,
+            "blocked": 1403
+          },
+          {
+            "hour": 14,
+            "requests": 10199,
+            "blocked": 1445
+          },
+          {
+            "hour": 15,
+            "requests": 10260,
+            "blocked": 1462
+          },
+          {
+            "hour": 16,
+            "requests": 10293,
+            "blocked": 1369
+          },
+          {
+            "hour": 17,
+            "requests": 10226,
+            "blocked": 1356
+          },
+          {
+            "hour": 18,
+            "requests": 10349,
+            "blocked": 1430
+          },
+          {
+            "hour": 19,
+            "requests": 10272,
+            "blocked": 1459
+          },
+          {
+            "hour": 20,
+            "requests": 10268,
+            "blocked": 1432
+          },
+          {
+            "hour": 21,
+            "requests": 10366,
+            "blocked": 1460
+          },
+          {
+            "hour": 22,
+            "requests": 10206,
+            "blocked": 1403
+          },
+          {
+            "hour": 23,
+            "requests": 10250,
+            "blocked": 1437
+          }
+        ],
+        "by_operator": [
+          {
+            "operator": "and",
+            "blocked": true,
+            "count": 4366
+          },
+          {
+            "operator": "elemMatch",
+            "blocked": true,
+            "count": 666
+          },
+          {
+            "operator": "eq",
+            "blocked": false,
+            "count": 6891
+          },
+          {
+            "operator": "eq",
+            "blocked": true,
+            "count": 1028
+          },
+          {
+            "operator": "exists",
+            "blocked": true,
+            "count": 3534
+          },
+          {
+            "operator": "gt",
+            "blocked": false,
+            "count": 19221
+          },
+          {
+            "operator": "gt",
+            "blocked": true,
+            "count": 2134
+          },
+          {
+            "operator": "gte",
+            "blocked": false,
+            "count": 23648
+          },
+          {
+            "operator": "gte",
+            "blocked": true,
+            "count": 388
+          },
+          {
+            "operator": "in",
+            "blocked": false,
+            "count": 7425
+          },
+          {
+            "operator": "in",
+            "blocked": true,
+            "count": 1490
+          },
+          {
+            "operator": "lt",
+            "blocked": false,
+            "count": 28585
+          },
+          {
+            "operator": "lt",
+            "blocked": true,
+            "count": 230
+          },
+          {
+            "operator": "lte",
+            "blocked": false,
+            "count": 12334
+          },
+          {
+            "operator": "ne",
+            "blocked": true,
+            "count": 3394
+          },
+          {
+            "operator": "nin",
+            "blocked": true,
+            "count": 1423
+          },
+          {
+            "operator": "nor",
+            "blocked": true,
+            "count": 147
+          },
+          {
+            "operator": "not",
+            "blocked": true,
+            "count": 2474
+          },
+          {
+            "operator": "or",
+            "blocked": true,
+            "count": 5134
+          },
+          {
+            "operator": "regex",
+            "blocked": false,
+            "count": 11228
+          },
+          {
+            "operator": "regex",
+            "blocked": true,
+            "count": 4214
+          },
+          {
+            "operator": "size",
+            "blocked": true,
+            "count": 1109
+          },
+          {
+            "operator": "type",
+            "blocked": true,
+            "count": 2499
+          },
+          {
+            "operator": "where",
+            "blocked": true,
+            "count": 2437
+          }
+        ]
+      },
+      "pandas": {
+        "total_seconds": [
+          24.47,
+          23.73,
+          24.88
+        ],
+        "records_per_second": 10216,
+        "stage_seconds": {
+          "ingest": 0.08,
+          "validate_clean": 0.49,
+          "features_detection_export": 23.57,
+          "aggregate": 0.38
+        },
+        "peak_memory_mb": 4176,
+        "rows_read": 250000,
+        "rows_invalid": 1263,
+        "rows_duplicate": 1272,
+        "rows_processed": 247465
+      }
+    },
+    "500000": {
+      "generation_seconds": 19.91,
+      "spark": {
+        "total_seconds": [
+          45.52,
+          44.63,
+          46.08
+        ],
+        "records_per_second": 10984,
+        "stage_seconds": {
+          "ingest": 18.65,
+          "validate_clean": 2.07,
+          "features_detection_export": 23.8,
+          "aggregate": 0.93
+        },
+        "peak_memory_mb": 5086,
+        "rows_read": 500000,
+        "rows_invalid": 2531,
+        "rows_duplicate": 2489,
+        "rows_processed": 494980
+      },
+      "aggregates": {
+        "verdicts": [
+          {
+            "label": 0,
+            "blocked": false,
+            "count": 420246
+          },
+          {
+            "label": 1,
+            "blocked": false,
+            "count": 6173
+          },
+          {
+            "label": 1,
+            "blocked": true,
+            "count": 68561
+          }
+        ],
+        "by_endpoint": [
+          {
+            "endpoint": "/login",
+            "blocked": false,
+            "count": 169051
+          },
+          {
+            "endpoint": "/login",
+            "blocked": true,
+            "count": 31754
+          },
+          {
+            "endpoint": "/products/filter",
+            "blocked": false,
+            "count": 64066
+          },
+          {
+            "endpoint": "/products/filter",
+            "blocked": true,
+            "count": 4613
+          },
+          {
+            "endpoint": "/profile/update",
+            "blocked": false,
+            "count": 41770
+          },
+          {
+            "endpoint": "/profile/update",
+            "blocked": true,
+            "count": 10791
+          },
+          {
+            "endpoint": "/search",
+            "blocked": false,
+            "count": 151532
+          },
+          {
+            "endpoint": "/search",
+            "blocked": true,
+            "count": 21403
+          }
+        ],
+        "by_hour": [
+          {
+            "hour": 0,
+            "requests": 20540,
+            "blocked": 2804
+          },
+          {
+            "hour": 1,
+            "requests": 20596,
+            "blocked": 2814
+          },
+          {
+            "hour": 2,
+            "requests": 20488,
+            "blocked": 2803
+          },
+          {
+            "hour": 3,
+            "requests": 21040,
+            "blocked": 2929
+          },
+          {
+            "hour": 4,
+            "requests": 20760,
+            "blocked": 2860
+          },
+          {
+            "hour": 5,
+            "requests": 20472,
+            "blocked": 2940
+          },
+          {
+            "hour": 6,
+            "requests": 20752,
+            "blocked": 2794
+          },
+          {
+            "hour": 7,
+            "requests": 20644,
+            "blocked": 2809
+          },
+          {
+            "hour": 8,
+            "requests": 20578,
+            "blocked": 2888
+          },
+          {
+            "hour": 9,
+            "requests": 20706,
+            "blocked": 2940
+          },
+          {
+            "hour": 10,
+            "requests": 20592,
+            "blocked": 2811
+          },
+          {
+            "hour": 11,
+            "requests": 20850,
+            "blocked": 2865
+          },
+          {
+            "hour": 12,
+            "requests": 20730,
+            "blocked": 2859
+          },
+          {
+            "hour": 13,
+            "requests": 20528,
+            "blocked": 2929
+          },
+          {
+            "hour": 14,
+            "requests": 20435,
+            "blocked": 2841
+          },
+          {
+            "hour": 15,
+            "requests": 20666,
+            "blocked": 2940
+          },
+          {
+            "hour": 16,
+            "requests": 20500,
+            "blocked": 2763
+          },
+          {
+            "hour": 17,
+            "requests": 20636,
+            "blocked": 2784
+          },
+          {
+            "hour": 18,
+            "requests": 20758,
+            "blocked": 2875
+          },
+          {
+            "hour": 19,
+            "requests": 20609,
+            "blocked": 2900
+          },
+          {
+            "hour": 20,
+            "requests": 20479,
+            "blocked": 2854
+          },
+          {
+            "hour": 21,
+            "requests": 20727,
+            "blocked": 2859
+          },
+          {
+            "hour": 22,
+            "requests": 20474,
+            "blocked": 2854
+          },
+          {
+            "hour": 23,
+            "requests": 20420,
+            "blocked": 2846
+          }
+        ],
+        "by_operator": [
+          {
+            "operator": "and",
+            "blocked": true,
+            "count": 8628
+          },
+          {
+            "operator": "elemMatch",
+            "blocked": true,
+            "count": 1348
+          },
+          {
+            "operator": "eq",
+            "blocked": false,
+            "count": 13738
+          },
+          {
+            "operator": "eq",
+            "blocked": true,
+            "count": 2052
+          },
+          {
+            "operator": "exists",
+            "blocked": true,
+            "count": 7048
+          },
+          {
+            "operator": "gt",
+            "blocked": false,
+            "count": 38558
+          },
+          {
+            "operator": "gt",
+            "blocked": true,
+            "count": 4202
+          },
+          {
+            "operator": "gte",
+            "blocked": false,
+            "count": 47198
+          },
+          {
+            "operator": "gte",
+            "blocked": true,
+            "count": 786
+          },
+          {
+            "operator": "in",
+            "blocked": false,
+            "count": 14632
+          },
+          {
+            "operator": "in",
+            "blocked": true,
+            "count": 3044
+          },
+          {
+            "operator": "lt",
+            "blocked": false,
+            "count": 57076
+          },
+          {
+            "operator": "lt",
+            "blocked": true,
+            "count": 456
+          },
+          {
+            "operator": "lte",
+            "blocked": false,
+            "count": 24607
+          },
+          {
+            "operator": "ne",
+            "blocked": true,
+            "count": 6734
+          },
+          {
+            "operator": "nin",
+            "blocked": true,
+            "count": 2871
+          },
+          {
+            "operator": "nor",
+            "blocked": true,
+            "count": 293
+          },
+          {
+            "operator": "not",
+            "blocked": true,
+            "count": 4930
+          },
+          {
+            "operator": "or",
+            "blocked": true,
+            "count": 10276
+          },
+          {
+            "operator": "regex",
+            "blocked": false,
+            "count": 22528
+          },
+          {
+            "operator": "regex",
+            "blocked": true,
+            "count": 8392
+          },
+          {
+            "operator": "size",
+            "blocked": true,
+            "count": 2148
+          },
+          {
+            "operator": "type",
+            "blocked": true,
+            "count": 5071
+          },
+          {
+            "operator": "where",
+            "blocked": true,
+            "count": 4971
+          }
+        ]
+      },
+      "pandas": {
+        "total_seconds": [
+          48.59,
+          48.44,
+          48.86
+        ],
+        "records_per_second": 10290,
+        "stage_seconds": {
+          "ingest": 0.13,
+          "validate_clean": 1.15,
+          "features_detection_export": 46.88,
+          "aggregate": 0.69
+        },
+        "peak_memory_mb": 5897,
+        "rows_read": 500000,
+        "rows_invalid": 2531,
+        "rows_duplicate": 2489,
+        "rows_processed": 494980
+      }
+    }
+  },
+  "speedup": {
+    "1": {
+      "total_seconds": [
+        84.11,
+        79.05,
+        87.67
+      ],
+      "records_per_second": 1189,
+      "stage_seconds": {
+        "ingest": 26.16,
+        "validate_clean": 2.74,
+        "features_detection_export": 52.31,
+        "aggregate": 1.77
+      },
+      "peak_memory_mb": 4187,
+      "rows_read": 100000,
+      "rows_invalid": 488,
+      "rows_duplicate": 502,
+      "rows_processed": 99010
+    },
+    "2": {
+      "total_seconds": [
+        53.59,
+        53.16,
+        54.6
+      ],
+      "records_per_second": 1866,
+      "stage_seconds": {
+        "ingest": 20.03,
+        "validate_clean": 1.33,
+        "features_detection_export": 31.38,
+        "aggregate": 1.1
+      },
+      "peak_memory_mb": 4495,
+      "rows_read": 100000,
+      "rows_invalid": 488,
+      "rows_duplicate": 502,
+      "rows_processed": 99010
+    },
+    "4": {
+      "total_seconds": [
+        43.36,
+        42.97,
+        43.72
+      ],
+      "records_per_second": 2306,
+      "stage_seconds": {
+        "ingest": 19.1,
+        "validate_clean": 0.85,
+        "features_detection_export": 22.25,
+        "aggregate": 0.86
+      },
+      "peak_memory_mb": 4546,
+      "rows_read": 100000,
+      "rows_invalid": 488,
+      "rows_duplicate": 502,
+      "rows_processed": 99010
+    },
+    "8": {
+      "total_seconds": [
+        44.16,
+        43.8,
+        45.43
+      ],
+      "records_per_second": 2264,
+      "stage_seconds": {
+        "ingest": 20.03,
+        "validate_clean": 0.67,
+        "features_detection_export": 22.63,
+        "aggregate": 0.84
+      },
+      "peak_memory_mb": 4126,
+      "rows_read": 100000,
+      "rows_invalid": 488,
+      "rows_duplicate": 502,
+      "rows_processed": 99010
+    },
+    "16": {
+      "total_seconds": [
+        45.47,
+        44.94,
+        47.3
+      ],
+      "records_per_second": 2199,
+      "stage_seconds": {
+        "ingest": 20.58,
+        "validate_clean": 0.73,
+        "features_detection_export": 23.41,
+        "aggregate": 0.88
+      },
+      "peak_memory_mb": 4147,
+      "rows_read": 100000,
+      "rows_invalid": 488,
+      "rows_duplicate": 502,
+      "rows_processed": 99010
+    }
+  },
+  "quality_by_training_size": [
+    {
+      "training_rows": 1000,
+      "distinct_feature_vectors": 402,
+      "payload": {
+        "precision": 0.75,
+        "recall": 0.75,
+        "f1": 0.75,
+        "fpr": 0.0428
+      },
+      "context": {
+        "precision": 0.7083,
+        "recall": 0.7727,
+        "f1": 0.7391,
+        "fpr": 0.0545
+      }
+    },
+    {
+      "training_rows": 5000,
+      "distinct_feature_vectors": 1043,
+      "payload": {
+        "precision": 0.8182,
+        "recall": 0.6136,
+        "f1": 0.7013,
+        "fpr": 0.0233
+      },
+      "context": {
+        "precision": 0.7647,
+        "recall": 0.8864,
+        "f1": 0.8211,
+        "fpr": 0.0467
+      }
+    },
+    {
+      "training_rows": 20000,
+      "distinct_feature_vectors": 2059,
+      "payload": {
+        "precision": 0.8125,
+        "recall": 0.5909,
+        "f1": 0.6842,
+        "fpr": 0.0233
+      },
+      "context": {
+        "precision": 0.7381,
+        "recall": 0.7045,
+        "f1": 0.7209,
+        "fpr": 0.0428
+      }
+    },
+    {
+      "training_rows": 100000,
+      "distinct_feature_vectors": 3622,
+      "payload": {
+        "precision": 0.7931,
+        "recall": 0.5227,
+        "f1": 0.6301,
+        "fpr": 0.0233
+      },
+      "context": {
+        "precision": 0.7209,
+        "recall": 0.7045,
+        "f1": 0.7126,
+        "fpr": 0.0467
+      }
+    },
+    {
+      "training_rows": 300000,
+      "distinct_feature_vectors": 4551,
+      "payload": {
+        "precision": 0.7931,
+        "recall": 0.5227,
+        "f1": 0.6301,
+        "fpr": 0.0233
+      },
+      "context": {
+        "precision": 0.7442,
+        "recall": 0.7273,
+        "f1": 0.7356,
+        "fpr": 0.0428
+      }
+    }
+  ]
+}

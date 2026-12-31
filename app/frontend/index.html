@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BD-44 NoSQL Injection Detection</title>
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div><h1>Context-aware NoSQL injection detection</h1>
+      <p class="muted">BD-44 · research prototype · request context and benign traffic are synthetic</p></div>
+    <span id="status" class="pill" role="status">connecting…</span>
+  </header>
+  <nav aria-label="Sections" role="tablist"></nav>
+  <main id="main" tabindex="-1">
+    <section id="overview" data-title="Overview">
+      <div id="tiles" class="tiles"></div>
+      <div class="card"><h2>What the middleware did</h2><div id="chart-outcomes" class="chart"></div></div>
+    </section>
+
+    <section id="live" data-title="Live detection">
+      <div class="card">
+        <h2>Send a real request through the middleware</h2>
+        <div class="row">
+          <label>Endpoint <select id="live-endpoint"></select></label>
+          <label>Example <select id="live-preset"></select></label>
+        </div>
+        <label for="live-body">JSON body</label>
+        <textarea id="live-body" rows="5" spellcheck="false"></textarea>
+        <button id="live-send">Send request</button>
+        <div id="live-result" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="context" data-title="Same input, different verdict">
+      <div class="card">
+        <h2>Judge one body at every endpoint</h2>
+        <p class="muted">Inspection only. Nothing reaches the database.</p>
+        <label for="ctx-body">JSON body</label>
+        <textarea id="ctx-body" rows="4" spellcheck="false">{"filters": {"age": {"$gt": 20}}}</textarea>
+        <button id="ctx-run">Compare endpoints</button>
+      </div>
+      <div id="ctx-result" class="grid" aria-live="polite"></div>
+    </section>
+
+    <section id="models" data-title="Model performance">
+      <div class="card"><h2>F1 on the held-out test families</h2>
+        <p class="muted">Mean of 5 seeds; bars show one standard deviation.</p><div id="chart-f1" class="chart"></div></div>
+      <div class="card"><h2>False-positive rate</h2><div id="chart-fpr" class="chart"></div></div>
+      <div class="card"><h2>All detectors</h2><div id="table-models" class="scroll"></div></div>
+      <div class="card"><h2>Confusion matrices (seed 42)</h2><div id="confusion" class="grid"></div></div>
+      <div class="card"><h2>Which features mattered</h2><div id="chart-importance" class="chart"></div></div>
+      <div class="card"><h2>Stronger text baselines: does context still help?</h2><p class="muted">Character n-grams, alone and with the structural features. Context helps only the combined model, and that result changed sign when the synthetic traffic changed.</p><div id="table-text" class="scroll"></div></div>
+    </section>
+
+    <section id="robust" data-title="Adversarial robustness">
+      <div class="card">
+        <h2>Recall on operator variants</h2>
+        <label>Detector <select id="robust-detector"></select></label>
+        <div id="chart-robust" class="chart tall"></div>
+        <div id="table-robust" class="scroll"></div>
+      </div>
+      <div class="card"><h2>Schema-conforming attacks the hybrid had not seen</h2><div id="table-templates" class="scroll"></div></div>
+    </section>
+
+    <section id="bigdata" data-title="Big data">
+      <p id="spark-note" class="muted"></p>
+      <div class="card"><h2>Batch processing time by log size</h2><div id="chart-time" class="chart"></div></div>
+      <div class="card"><h2>Throughput by log size</h2><div id="chart-throughput" class="chart"></div></div>
+      <div class="card"><h2>Speed-up with more cores</h2><div id="chart-speedup" class="chart"></div></div>
+      <div class="card"><h2>Detection quality by training-log size</h2><div id="chart-quality" class="chart"></div></div>
+      <div class="card"><h2>Largest batch: requests by hour of day</h2><div id="chart-hours" class="chart"></div></div>
+      <div class="card"><h2>Measured runs</h2><div id="table-spark" class="scroll"></div></div>
+    </section>
+
+    <section id="logs" data-title="Detection logs">
+      <div class="card">
+        <div class="row between"><h2>Latest 100 requests</h2><button id="logs-refresh" class="ghost">Refresh</button></div>
+        <div id="table-logs" class="scroll"></div>
+      </div>
+    </section>
+  </main>
+  <script src="/vendor/plotly.min.js"></script>
+  <script src="/assets/app.js"></script>
+</body>
+</html>

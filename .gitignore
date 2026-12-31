@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.egg-info/
+build/
+.pytest_cache/
+# dataset (no licence to redistribute), trained model and local outputs
+/data/
+/models/
+/backups/
+experiments/logs/
+experiments/archive/
+*.zip
+# course documents and working notes
+*.docx
+instructions.txt
+PROJECT_ANALYSIS.md
+PROJECT_STATUS.md
+CLAUDE.md
+.claude/

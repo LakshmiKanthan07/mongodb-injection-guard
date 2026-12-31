@@ -1,0 +1,205 @@
+{
+  "served": "hybrid-precise_rules_then_ml-e0acf157",
+  "option": "decoded",
+  "selected_by": "best mean validation F1 among models that serve every acceptance request",
+  "refused_acceptance_requests": {
+    "decoded": [],
+    "decoded_augmented": [
+      [
+        "/search",
+        {
+          "filters": {
+            "age": {
+              "$gt": 20
+            }
+          }
+        }
+      ],
+      [
+        "/search",
+        {
+          "filters": {
+            "age": {
+              "$gte": 20
+            }
+          }
+        }
+      ]
+    ]
+  },
+  "base": "E5_xgb_context",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "values": "[mean, std] over seeds",
+  "options": {
+    "decoded": {
+      "validation_f1": [
+        0.8205,
+        0.0453
+      ],
+      "unseen_combination_recall": [
+        0.9714,
+        0.0571
+      ],
+      "test": {
+        "precision": [
+          0.6655,
+          0.0574
+        ],
+        "recall": [
+          1.0,
+          0.0
+        ],
+        "f1": [
+          0.7977,
+          0.0409
+        ],
+        "fpr": [
+          0.0879,
+          0.0217
+        ]
+      },
+      "test_original": {
+        "precision": [
+          0.6655,
+          0.0574
+        ],
+        "recall": [
+          1.0,
+          0.0
+        ],
+        "f1": [
+          0.7977,
+          0.0409
+        ],
+        "fpr": [
+          0.6337,
+          0.0681
+        ]
+      },
+      "rules_test": {
+        "precision": [
+          0.6655,
+          0.0574
+        ],
+        "recall": [
+          1.0,
+          0.0
+        ],
+        "f1": [
+          0.7977,
+          0.0409
+        ],
+        "fpr": [
+          0.0879,
+          0.0217
+        ]
+      },
+      "rules_test_original": {
+        "precision": [
+          0.6655,
+          0.0574
+        ],
+        "recall": [
+          1.0,
+          0.0
+        ],
+        "f1": [
+          0.7977,
+          0.0409
+        ],
+        "fpr": [
+          0.6337,
+          0.0681
+        ]
+      }
+    },
+    "decoded_augmented": {
+      "validation_f1": [
+        0.8205,
+        0.0453
+      ],
+      "unseen_combination_recall": [
+        0.9714,
+        0.0571
+      ],
+      "test": {
+        "precision": [
+          0.6633,
+          0.0563
+        ],
+        "recall": [
+          1.0,
+          0.0
+        ],
+        "f1": [
+          0.7962,
+          0.04
+        ],
+        "fpr": [
+          0.0887,
+          0.0212
+        ]
+      },
+      "test_original": {
+        "precision": [
+          0.6655,
+          0.0574
+        ],
+        "recall": [
+          1.0,
+          0.0
+        ],
+        "f1": [
+          0.7977,
+          0.0409
+        ],
+        "fpr": [
+          0.6337,
+          0.0681
+        ]
+      },
+      "rules_test": {
+        "precision": [
+          0.6655,
+          0.0574
+        ],
+        "recall": [
+          1.0,
+          0.0
+        ],
+        "f1": [
+          0.7977,
+          0.0409
+        ],
+        "fpr": [
+          0.0879,
+          0.0217
+        ]
+      },
+      "rules_test_original": {
+        "precision": [
+          0.6655,
+          0.0574
+        ],
+        "recall": [
+          1.0,
+          0.0
+        ],
+        "f1": [
+          0.7977,
+          0.0409
+        ],
+        "fpr": [
+          0.6337,
+          0.0681
+        ]
+      }
+    }
+  }
+}
